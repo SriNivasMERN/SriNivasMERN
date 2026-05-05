@@ -44,5 +44,6 @@
 ## 📬 Contact
 
 - 📧 Email: srinivasmerndev@gmail.com
+  🌐 Portfolio: https://srinivas-developer.netlify.app
 
 ---
